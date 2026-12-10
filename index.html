@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisata Bengkulu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Explore<span>Bengkulu</span></h2>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinasi">Destinasi</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>JELAJAHI KEINDAHAN ALAM BENGKULU</h1>
+            <p>
+                Temukan keindahan alam, pantai, dan tempat wisata
+                terbaik yang ada di Provinsi Bengkulu.
+            </p>
+            <a href="#destinasi" class="btn">Jelajahi Sekarang</a>
+        </div>
+    </section>
+
+    <!-- Destinasi -->
+    <section class="destinasi" id="destinasi">
+        <h2>Destinasi Wisata</h2>
+        <p class="subtitle">Temukan tempat wisata favoritmu</p>
+
+        <div class="card-container">
+
+            <div class="card">
+                <img src="c:\Users\USER\Downloads\515fab9dbf6c755477306f02eddc5fb3.jpg"
+                     alt="Pantai">
+                <div class="card-content">
+                    <h3>Pantai Panjang</h3>
+                    <p>Nikmati pemandangan pantai yang indah dan suasana sunset.</p>
+                    <button onclick="lihatDetail('Pantai Panjang')">
+                        Lihat Detail
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="c:\Users\USER\Downloads\air-terjun-curug-sembilan-profile1638460073.jpeg"
+                     alt="curug 9">
+                <div class="card-content">
+                    <h3>curug 9</h3>
+                    <p>Jelajahi suasana alam yang hijau dan menyegarkan.</p>
+                    <button onclick="lihatDetail('curug 9')">
+                        Lihat Detail
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="c:\Users\USER\Downloads\bukit-kaba-profile1637583612.jpg"
+                     alt="bukit kaba">
+                <div class="card-content">
+                    <h3>bukit kaba</h3>
+                    <p>Rasakan pengalaman menikmati keindahan alam pegunungan.</p>
+                    <button onclick="lihatDetail('bukit kaba')">
+                        Lihat Detail
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Tentang -->
+    <section class="tentang" id="tentang">
+        <div>
+            <h2>Tentang Explore Bengkulu</h2>
+            <p>
+                Explore Bengkulu merupakan website informasi wisata
+                yang membantu pengunjung mengenal berbagai destinasi
+                wisata menarik di Provinsi Bengkulu.
+            </p>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="kontak" id="kontak">
+        <h2>Hubungi Kami</h2>
+        <p>Silakan kirim pesan atau pertanyaan melalui formulir berikut.</p>
+
+        <form id="contactForm">
+            <input type="text" id="nama" placeholder="Nama Lengkap" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <textarea id="pesan" placeholder="Tulis pesan..." required></textarea>
+            <button type="submit">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Explore Bengkulu | Website Wisata</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
